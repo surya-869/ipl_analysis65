@@ -1,0 +1,19 @@
+2025-07-29 16:09:43,922:INFO:CSV files loaded successfully.
+2025-07-29 16:09:44,102:INFO:Data inserted into SQLite database successfully.
+2025-07-29 16:09:44,112:INFO:Executed SQL query: team_wins
+2025-07-29 16:09:44,116:INFO:Executed SQL query: top_batsmen
+2025-07-29 16:09:44,122:INFO:Executed SQL query: top_bowlers
+2025-07-29 16:09:44,132:INFO:Executed SQL query: most_mom
+2025-07-29 16:09:44,134:INFO:Executed SQL query: matches_per_season
+2025-07-29 16:09:44,148:INFO:Executed SQL query: top_scorer_per_match
+2025-07-29 16:09:44,159:INFO:Executed SQL query: average_runs_per_match
+2025-07-29 16:09:44,167:INFO:Executed SQL query: extras_by_team
+2025-07-29 16:09:44,182:INFO:Executed SQL query: strike_rate
+2025-07-29 16:09:44,194:INFO:Executed SQL query: economy_rate
+2025-07-29 16:15:39,002 - INFO - CSV files loaded and cleaned successfully.
+2025-07-29 16:15:39,122 - INFO - Data loaded into SQLite successfully.
+2025-07-29 16:19:02,054 - INFO - CSV files loaded and cleaned successfully.
+2025-07-29 16:19:02,118 - INFO - Data loaded into SQLite successfully.
+2025-07-29 16:21:21,612 - INFO - CSV files loaded and cleaned successfully.
+2025-07-29 16:21:21,682 - INFO - Data loaded into SQLite successfully.
+2025-07-29 16:45:31,354:INFO:Data loaded into database successfully
